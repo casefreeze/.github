@@ -23,7 +23,7 @@ Be the holder: get frozen, try to pay, appeal. Every step is a real call on Stel
 |---|---|
 | **[contracts](https://github.com/casefreeze/contracts)** | the case rules, a Soroban contract written in Rust |
 | **[kit](https://github.com/casefreeze/kit)** | the Stellar command line for issuers and holders, written in Go |
-| **[record](https://github.com/casefreeze/record)** | the public page of every case, written in Go |
+| **[record](https://github.com/casefreeze/record)** | the public page of one contract's cases, written in Go |
 
 **Documentation:** [All documents](https://github.com/casefreeze/contracts/blob/main/docs/README.md) ·
 [What a freeze on Stellar does](https://github.com/casefreeze/contracts/blob/main/docs/FREEZES.md) ·
