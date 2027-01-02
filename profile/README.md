@@ -29,5 +29,5 @@ Be the holder: get frozen, try to pay, appeal. Every step is a real call on Stel
 [What a freeze on Stellar does](https://github.com/casefreeze/contracts/blob/main/docs/FREEZES.md) ·
 [Example cases](https://casefreeze.github.io/record/)
 
-Testnet only. Not audited. A case is not a guarantee that tokens cannot move:
+Testnet only. Not audited. It is not a court, and it does not stop an issuer using its own key. A case is not a guarantee that tokens cannot move:
 [what it does not stop](https://github.com/casefreeze/contracts/blob/main/docs/LIMITATIONS.md).
